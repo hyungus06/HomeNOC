@@ -1,0 +1,29 @@
+{
+    "name": "homenoc",
+    "version": "0.0.0",
+    "description": "",
+    "homepage": "https://github.com/hyungus06/HomeNOC#readme",
+    "bugs": {
+        "url": "https://github.com/hyungus06/HomeNOC/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/hyungus06/HomeNOC.git"
+    },
+    "license": "",
+    "author": "Kim Donghyun",
+    "type": "commonjs",
+    "main": "",
+    "scripts": {
+        "test": ""
+    },
+    "dependencies": {
+        "ping": "^1.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "@types/ping": "^0.4.4",
+        "tsx": "^4.23.16",
+        "typescript": "^7.1.2"
+    }
+}
